@@ -8,7 +8,7 @@
 
 ## 🔗 Links Importantes
 - **Portfólio Online:** [https://fatec-jacarei-dsm-portfolio.github.io/ra2581392413003/](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392413003/)  
-- **Pitch de Apresentação:** [Assista aqui](https://youtu.be/WagZYGAmRsg)  
+- **Pitch de Apresentação:** [Assista aqui](https://youtu.be/QbTz0zk0eDM)  
 
 ---
 
