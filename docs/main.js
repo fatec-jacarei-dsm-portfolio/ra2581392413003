@@ -67,7 +67,10 @@ const translations = {
     "proj-acad-5-label": "ABP 5DSM – 1º Sem. 2026",
     "proj-acad-5-title": "WizardVision — ABP 5DSM – 1º Sem. 2026",
     "proj-acad-5-desc": "Sistema de informações para análise de desempenho físico de atletas de futebol com Inteligência Artificial e algoritmos de Machine Learning. Atuei como Scrum Master e no desenvolvimento do backend do sistema, desde a autenticação, importação de dados, desenvolvimento da API e aplicação de algoritmos de machine learning.",
-
+    "proj-acad-6-label": "ABP 6DSM – 2º Sem. 2026",
+    "proj-acad-6-title": "Chatbot de Orientação ao Consumidor — ABP 6DSM – 2º Sem. 2026",
+    "proj-acad-6-desc": "Sistema de atendimento digital desenvolvido em parceria com o PROCON de Jacareí-SP, com chatbot integrado ao WhatsApp para orientação sobre direitos do consumidor, fluxos decisórios e agendamento de atendimentos presenciais. Inclui painel web para gerenciamento dos atendimentos e agendamentos. Atuei como desenvolvedora na equipe TechWizards, participando do desenvolvimento da solução."
+    
     // Projetos Pessoais
     "proj-pes-1-title": "Sorveteria",
     "proj-pes-1-desc": "SPA com React e Next.js representando o site de uma sorveteria fictícia.",
@@ -165,7 +168,10 @@ const translations = {
     "proj-acad-5-label": "ABP 5DSM – 1º Sem. 2026",
     "proj-acad-5-title": "WizardVision — ABP 5DSM – 1º Sem. 2026",
     "proj-acad-5-desc": "Information system for analyzing the physical performance of soccer players using Artificial Intelligence and Machine Learning algorithms. I served as Scrum Master and worked on backend development, covering authentication, data import, API development, and machine learning algorithm implementation.",
-
+    "proj-acad-6-label": "ABP 6DSM – 2nd Sem. 2026",
+    "proj-acad-6-title": "Consumer Guidance Chatbot — ABP 6DSM – 2nd Sem. 2026",
+    "proj-acad-6-desc": "Digital customer service system developed in partnership with PROCON of Jacareí, Brazil, featuring a WhatsApp-integrated chatbot to provide guidance on consumer rights, decision-making flows, and in-person appointment scheduling. Includes a web dashboard for managing customer service interactions and appointments. I worked as a developer on the TechWizards team, contributing to the development of the solution."
+    
     // Personal Projects
     "proj-pes-1-title": "Ice Cream Shop",
     "proj-pes-1-desc": "SPA built with React and Next.js representing a fictional ice cream shop website.",
