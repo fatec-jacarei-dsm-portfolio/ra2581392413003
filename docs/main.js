@@ -19,7 +19,7 @@ const translations = {
 
     // Sobre
     "about-title": "Sobre Mim",
-    "about-p1": "Sou desenvolvedora de Software Multiplataforma em início de carreira, com foco em <strong>desenvolvimento Full Stack</strong> e experiência prática em projetos web, APIs, automações e aplicações interativas. Trabalho com <strong>JavaScript, TypeScript, React, Node.js, Python, SQL</strong> e criação de <strong>APIs REST</strong>, sempre buscando transformar ideias em soluções funcionais, organizadas e bem estruturadas.",
+    "about-p1": "Sou desenvolvedora de Software Multiplataforma em início de carreira, com foco em <strong>desenvolvimento Full Stack</strong> e experiência prática em aplicações web, APIs e automações. Tenho experiência com <strong>Go, JavaScript, TypeScript, React, Next.js, SQL e PostgreSQL</strong>, além de contato com <strong>Docker e Google Cloud Platform (GCP)</strong>. Busco evoluir principalmente em desenvolvimento backend e construção de soluções completas, colaborando em equipe e aplicando boas práticas de desenvolvimento.",
     "about-p2": "Ao longo da minha formação, desenvolvi projetos completos, desde sistemas web até jogos e experiências interativas em Unity, explorando lógica, dados e interface. Fora do código, gosto de jogos, leitura e exercício físico — interesses que influenciam meu modo de pensar, trazendo criatividade, disciplina e resolução de problemas para o desenvolvimento de software.",
     "about-btn": "Baixar Currículo",
 
@@ -69,8 +69,8 @@ const translations = {
     "proj-acad-5-desc": "Sistema de informações para análise de desempenho físico de atletas de futebol com Inteligência Artificial e algoritmos de Machine Learning. Atuei como Scrum Master e no desenvolvimento do backend do sistema, desde a autenticação, importação de dados, desenvolvimento da API e aplicação de algoritmos de machine learning.",
     "proj-acad-6-label": "ABP 6DSM – 2º Sem. 2026",
     "proj-acad-6-title": "Chatbot de Orientação ao Consumidor — ABP 6DSM – 2º Sem. 2026",
-    "proj-acad-6-desc": "Sistema de atendimento digital desenvolvido em parceria com o PROCON de Jacareí-SP, com chatbot integrado ao WhatsApp para orientação sobre direitos do consumidor, fluxos decisórios e agendamento de atendimentos presenciais. Inclui painel web para gerenciamento dos atendimentos e agendamentos. Atuei como desenvolvedora na equipe TechWizards, participando do desenvolvimento da solução."
-    
+    "proj-acad-6-desc": "Sistema de atendimento digital desenvolvido em parceria com o PROCON de Jacareí-SP, com chatbot integrado ao WhatsApp para orientação sobre direitos do consumidor e agendamento de atendimentos. Atuei como desenvolvedora na equipe TechWizards, contribuindo para o painel web de gerenciamento, o registro de interações localmente e no banco de dados e a reformulação de respostas com Inteligência Artificial.",
+
     // Projetos Pessoais
     "proj-pes-1-title": "Sorveteria",
     "proj-pes-1-desc": "SPA com React e Next.js representando o site de uma sorveteria fictícia.",
@@ -120,7 +120,7 @@ const translations = {
 
     // About
     "about-title": "About Me",
-    "about-p1": "I'm an early-career Multiplatform Software Developer focused on <strong>Full Stack development</strong> with hands-on experience in web projects, APIs, automation, and interactive applications. I work with <strong>JavaScript, TypeScript, React, Node.js, Python, SQL</strong> and building <strong>REST APIs</strong>, always striving to turn ideas into functional, organized, and well-structured solutions.",
+    "about-p1": "I am an early-career Multiplatform Software Developer focused on <strong>Full Stack development</strong>, with hands-on experience in web applications, APIs, and automation. I have experience with <strong>Go, JavaScript, TypeScript, React, Next.js, SQL, and PostgreSQL</strong>, as well as exposure to <strong>Docker and Google Cloud Platform (GCP)</strong>. I am especially interested in growing in backend development and building end-to-end solutions while collaborating with a team and applying sound software development practices.",
     "about-p2": "Throughout my studies, I've built complete projects — from web systems to games and interactive experiences in Unity — exploring logic, data, and interface design. Outside of code, I enjoy gaming, reading, and working out — interests that shape my thinking, bringing creativity, discipline, and problem-solving to software development.",
     "about-btn": "Download Resume",
 
@@ -170,8 +170,8 @@ const translations = {
     "proj-acad-5-desc": "Information system for analyzing the physical performance of soccer players using Artificial Intelligence and Machine Learning algorithms. I served as Scrum Master and worked on backend development, covering authentication, data import, API development, and machine learning algorithm implementation.",
     "proj-acad-6-label": "ABP 6DSM – 2nd Sem. 2026",
     "proj-acad-6-title": "Consumer Guidance Chatbot — ABP 6DSM – 2nd Sem. 2026",
-    "proj-acad-6-desc": "Digital customer service system developed in partnership with PROCON of Jacareí, Brazil, featuring a WhatsApp-integrated chatbot to provide guidance on consumer rights, decision-making flows, and in-person appointment scheduling. Includes a web dashboard for managing customer service interactions and appointments. I worked as a developer on the TechWizards team, contributing to the development of the solution."
-    
+    "proj-acad-6-desc": "Digital customer service system developed in partnership with PROCON of Jacareí, Brazil, featuring a WhatsApp-integrated chatbot for consumer-rights guidance and appointment scheduling. As a developer on the TechWizards team, I contributed to the web dashboard, interaction logging both locally and in the database, and AI-assisted response reformulation.",
+
     // Personal Projects
     "proj-pes-1-title": "Ice Cream Shop",
     "proj-pes-1-desc": "SPA built with React and Next.js representing a fictional ice cream shop website.",
